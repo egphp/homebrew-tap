@@ -8,7 +8,7 @@ cask "mizanseal" do
   url "https://egphp.com/downloads/mizanseal/MizanSeal-Desktop-#{version}-#{arch}.pkg",
       verified: "egphp.com/downloads/mizanseal/"
   name "MizanSeal"
-  desc "Egyptian ETA e-Invoice & e-Receipt USB e-Token signing suite and Form 10 VAT ledger"
+  desc "Egypt ETA e-Invoice, e-Receipt, USB token signer, PDF exporter & VAT Form 10"
   homepage "https://mizanseal.com/"
 
   livecheck do
