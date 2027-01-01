@@ -1,14 +1,14 @@
 cask "mizanseal" do
-  arch arm: "arm64", intel: "x64"
+  arch arm: "arm64", intel: "204aa83dab757a03a5bb3e7f4fe7a2d60240fb03eca593b66d351199e43c80dc"
 
-  version "1.0.36"
-  sha256 arm:   "0993a6c72dead24c0294dc7412ff81aa81bb40873de8e6652f647efda5c635bd",
-         intel: "fb5c6a159432c8ca4802488fa16bba268f21e903561c19ce4a552f57075ca137"
+  version "1.0.39"
+  sha256 arm:   "ba728c415df471e72ed645d81b12070dd24366586177804d4cec027c6b82d28c",
+         intel: "204aa83dab757a03a5bb3e7f4fe7a2d60240fb03eca593b66d351199e43c80dc"
 
   url "https://egphp.com/downloads/mizanseal/MizanSeal-Desktop-#{version}-#{arch}.pkg",
       verified: "egphp.com/downloads/mizanseal/"
   name "MizanSeal"
-  desc "Egypt ETA e-Invoice, e-Receipt, USB token signer, PDF exporter & VAT Form 10"
+  desc "Egyptian ETA e-Invoice & e-Receipt USB e-Token signing suite and Form 10 VAT ledger"
   homepage "https://mizanseal.com/"
 
   livecheck do
