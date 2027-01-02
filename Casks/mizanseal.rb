@@ -1,9 +1,9 @@
 cask "mizanseal" do
-  arch arm: "arm64", intel: "204aa83dab757a03a5bb3e7f4fe7a2d60240fb03eca593b66d351199e43c80dc"
+  arch arm: "arm64", intel: "x64"
 
-  version "1.0.39"
-  sha256 arm:   "ba728c415df471e72ed645d81b12070dd24366586177804d4cec027c6b82d28c",
-         intel: "204aa83dab757a03a5bb3e7f4fe7a2d60240fb03eca593b66d351199e43c80dc"
+  version "1.0.40"
+  sha256 arm:   "dc405ed4545606936297becfdf5cc094e98586f168931951f29e165f54aba00d",
+         intel: "ad6802bb7c264dc49e1ade8ffc2e8190d12268f80ba6c917356891c057282273"
 
   url "https://egphp.com/downloads/mizanseal/MizanSeal-Desktop-#{version}-#{arch}.pkg",
       verified: "egphp.com/downloads/mizanseal/"
